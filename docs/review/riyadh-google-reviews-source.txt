@@ -1,0 +1,100 @@
+Browser tab: 4, Title: "كهربائي سيارات زين باكستانى‏ -‏ خرائط ‪Google‬‏‏", URL: "https://www.google.com/maps/place/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A+%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA+%D8%B2%D9%8A%D9%86+%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%89%E2%80%AD/@24.7045382,46.8377692,17z/data=!4m8!3m7!1s0x3e2fa90071b1ad45:0x42a33794a10ede39!8m2!3d24.7045382!4d46.8377692!9m1!1b1!16s%2Fg%2F11z8q4lyhs?hl=ar&entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 41-131
++						144 container Hassan Mostafa
++							145 container
++								146 button صورة "Hassan Mostafa"
++								147 button Hassan Mostafa 3 مراجعات · صورة واحدة
++									148 text Hassan Mostafa
++									149 text 3 مراجعات · صورة واحدة
++								150 button إجراءات يجب اتّباعها في ما يخص مراجعة "Hassan Mostafa"
++								151 image 5 نجوم
++								152 text قبل 3 أشهر
++								153 text كويس ومناسب لاكن لازم تركز معاه
++								154 button صيانة كهرباء ومكيفات السيارات
++								155 checkbox Description: معحب, Value: 0
++									156 container
++										157 text أعجبني
++								158 button مشاركة مراجعة "Hassan Mostafa"
++									159 container
++										160 text مشاركة
++						161 container Faisal Kanaan
++							162 container
++								163 button صورة "Faisal Kanaan"
++								164 button Faisal Kanaan مرشد محلي · 21 مراجعة · 5 صور
++									165 text Faisal Kanaan
++									166 text مرشد محلي · 21 مراجعة · 5 صور
++								167 button إجراءات يجب اتّباعها في ما يخص مراجعة "Faisal Kanaan"
++								168 image نجمة واحدة
++								169 text قبل شهرين
++								170 text هذا نصاب حسبي الله ونعم الوكيل.. ما يفهم بالكهرباء و عطب المكيف و ما اعترف انه هو الي سبب عطل المكيف لا انصح بالتعامل معه
++								171 checkbox Description: معحب, Value: 0
++									172 container
++										173 text أعجبني
++								174 button مشاركة مراجعة "Faisal Kanaan"
++									175 container
++										176 text مشاركة
++								177 text رد من المالك قبل شهرين من هو؟ هل له اسم؟ أخبرني بمشكلتك يا أخي، راسلني على واتساب على الرقم 0575632860!
++								178 switch تمت الترجمة بواسطة Google ・ عرض النص الأصلي (الإنجليزية), Value: 1
++									179 text تمت الترجمة بواسطة Google
++									180 text ・
++									181 text عرض النص الأصلي (الإنجليزية)
++						182 container Yahya moh
++							183 container
++								184 button صورة "Yahya moh"
++								185 button Yahya moh 7 مراجعات · 4 صور
++									186 text Yahya moh
++									187 text 7 مراجعات · 4 صور
++								188 button إجراءات يجب اتّباعها في ما يخص مراجعة "Yahya moh"
++								189 image 5 نجوم
++								190 text قبل 3 أشهر
++								191 text ممتاز واسعارة معقولة
++								192 checkbox Description: معحب, Value: 0
++									193 container
++										194 text أعجبني
++								195 button مشاركة مراجعة "Yahya moh"
++									196 container
++										197 text مشاركة
++						198 container أحمد المطيري
++							199 container
++								200 button صورة "أحمد المطيري"
++								201 button أحمد المطيري 5 مراجعات · صورة واحدة
++									202 text أحمد المطيري
++									203 text 5 مراجعات · صورة واحدة
++								204 button إجراءات يجب اتّباعها في ما يخص مراجعة "أحمد المطيري"
++								205 image 5 نجوم
++								206 text قبل 3 أشهر
++								207 text كهربائي مكيفات ممتاز جدا جدا 🫡 …
++								208 checkbox Description: معحب, Value: 0
++									209 container
++										210 text أعجبني
++								211 button مشاركة مراجعة "أحمد المطيري"
++									212 container
++										213 text مشاركة
++						214 container Muhammad Bilal
++							215 container
++								216 button صورة "Muhammad Bilal"
++								217 button Muhammad Bilal 6 مراجعات · 4 صور
++									218 text Muhammad Bilal
++									219 text 6 مراجعات · 4 صور
++								220 button إجراءات يجب اتّباعها في ما يخص مراجعة "Muhammad Bilal"
++								221 image 5 نجوم
++								222 text قبل 3 أشهر
++								223 text زين ما شاء الله يقوم بعمل جيد جداً، وهو شخص صادق.
++								224 switch تمت الترجمة بواسطة Google ・ عرض النص الأصلي (الهندية), Value: 1
++									225 text تمت الترجمة بواسطة Google
++									226 text ・
++									227 text عرض النص الأصلي (الهندية)
++								228 button الصورة 1 في مراجعة "Muhammad Bilal"
++								229 checkbox Description: معحب, Value: 0
++									230 container
++										231 text أعجبني
++								232 button مشاركة مراجعة "Muhammad Bilal"
++									233 container
++										234 text مشاركة
++						235 button عرض المزيد من المراجعات (17)
++							236 container
++								237 text عرض المزيد من المراجعات (17)
++						238 text تظهر لك طريقة عرض محدودة من "خرائط Google".
++						239 button عرض المزيد
+The focused UI element is 17 tab (selectable, settable, boolean) Description: نظرة عامة حول كهربائي سيارات زين باكستانى, Value: 0

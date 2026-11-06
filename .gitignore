@@ -1,0 +1,16 @@
+# Supplied source photos; the site uses selected, optimized WebP copies in assets/webp/.
+assets/**/*.png
+assets/**/*.jpeg
+assets/**/*.jpg
+# Source WebP duplicates and photographs superseded by the Riyadh imagery.
+assets/webp/
+public/images/pakistan-1.webp
+public/images/riyadh-1.webp
+public/images/riyadh-6.webp
+node_modules/
+.next/
+.next-dev/
+.env*
+!.env.example
+*.tsbuildinfo
+.vercel/
