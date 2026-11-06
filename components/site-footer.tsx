@@ -17,17 +17,19 @@ export function SiteFooter(){
       <Link href="/emergency" className="emergency-shortcut"><Icon name="phone" size={17}/><T text="Emergency contact"/><span aria-hidden="true">↗</span></Link>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} <bdi dir="ltr">Zain Car AC &amp; Tuning Center</bdi></span><LanguageLinks/><span className="flex items-center gap-2"><Icon name="pin" size={13}/><T text="As Saadah, Riyadh"/></span></div>
     </div></footer>
-    <div style={{background:"#0a0a0a",borderTop:"1px solid #222"}}>
-      <div className="site-container" style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:"0.5rem",padding:"0.75rem 0"}}>
-        <span style={{color:"#a0a0a0",fontSize:"0.78rem",letterSpacing:"0.01em"}}>
-          Powered by <a href="https://quantumsolutiongroup.com" target="_blank" rel="noopener noreferrer" style={{color:"#60a5fa",fontWeight:600,textDecoration:"none"}}>Quantum Solution Group</a>
-          <span style={{color:"#555",margin:"0 0.4rem"}}>|</span>
-          <span style={{color:"#d1d5db"}}>Abdullah Shahid</span>
+    <div className="powered-bar">
+      <div className="site-container powered-bar-inner">
+        <span className="powered-left">
+          Powered by{" "}
+          <a href="https://wa.me/923297969295" target="_blank" rel="noopener noreferrer" className="powered-link">
+            Quantum Solution Group
+          </a>
+          <span className="powered-sep">|</span>
+          <span className="powered-name">Abdullah Shahid</span>
         </span>
-        <span style={{display:"flex",alignItems:"center",gap:"0.5rem",color:"#a0a0a0",fontSize:"0.78rem"}}>
-          <span style={{background:"#1a1a2e",border:"1px solid #2a2a4a",borderRadius:"4px",padding:"1px 7px",color:"#818cf8",fontWeight:700,fontSize:"0.72rem",letterSpacing:"0.05em"}}>REAL</span>
-          <span style={{color:"#555"}}>©</span>
-          <span style={{color:"#e5e7eb",fontWeight:600}}>2026 Zain Autos</span>
+        <span className="powered-right">
+          <span className="real-badge">REAL</span>
+          <span className="powered-copy">© 2026 Zain Autos</span>
         </span>
       </div>
     </div>
