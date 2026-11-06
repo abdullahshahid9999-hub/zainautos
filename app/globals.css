@@ -46,7 +46,7 @@ html[dir=rtl] .directional-arrow{transform:rotate(180deg)}
 .hero-stage{position:relative;isolation:isolate;overflow:hidden;background:#fff;color:#092650}
 .hero-art{position:absolute;inset:0;z-index:-1}
 .hero-art img{object-fit:cover;object-position:center center}
-.hero-layout{min-height:740px;position:relative;padding-block:48px 280px}
+.hero-layout{min-height:740px;position:relative;padding-block:48px 80px}
 .hero-copy{margin-left:auto;width:57%;max-width:700px}
 .hero-stage .eyebrow{color:#0968d4}
 .hero-title{font-size:clamp(44px,4.7vw,68px);font-weight:800;line-height:1.06;letter-spacing:-.045em;margin:19px 0 20px}
@@ -178,7 +178,7 @@ textarea.emergency-input{resize:vertical;min-height:88px}
 .emergency-call bdi{display:inline-block}
 .emergency-shortcut{display:inline-flex;gap:9px;align-items:center;color:var(--brand);font-weight:650;font-size:15px;line-height:1.8;margin-top:18px;text-decoration:underline;text-underline-offset:4px}
 .emergency-enquiry-link{margin:0 0 20px}
-.emergency-home-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;padding:15px 23px;min-height:54px;max-width:100%;border:1px solid #b91c1c;border-radius:9px;background:#c62828;color:#fff;font-size:17px;font-weight:700;line-height:1.6;box-shadow:0 6px 18px #c6282826;transition:background .2s,box-shadow .2s}
+.emergency-home-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;padding:15px 23px;min-height:54px;max-width:fit-content;border:1px solid #b91c1c;border-radius:9px;background:#c62828;color:#fff;font-size:17px;font-weight:700;line-height:1.6;box-shadow:0 6px 18px #c6282826;transition:background .2s,box-shadow .2s;position:relative;z-index:1}
 .emergency-home-button:hover{background:#a91c1c;box-shadow:0 8px 22px #c6282838}
 .emergency-home-button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
 .header-emergency{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;min-height:42px;padding:8px 12px;border-radius:8px;background:#c62828;color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
