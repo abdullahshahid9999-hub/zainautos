@@ -18,18 +18,27 @@ export function SiteFooter(){
       <div className="footer-bottom"><span>© {new Date().getFullYear()} <bdi dir="ltr">Zain Car AC &amp; Tuning Center</bdi></span><LanguageLinks/><span className="flex items-center gap-2"><Icon name="pin" size={13}/><T text="As Saadah, Riyadh"/></span></div>
     </div></footer>
     <div className="powered-bar">
-      <div className="site-container powered-bar-inner">
-        <span className="powered-left">
-          Powered by{" "}
-          <a href="https://wa.me/923297969295" target="_blank" rel="noopener noreferrer" className="powered-link">
-            Quantum Solution Group
+      <div className="site-container powered-bar-inner" dir="ltr">
+        <span className="powered-copy">Zain Autos &copy; 2026</span>
+        <span className="powered-right">
+          Powered by&nbsp;
+          <a
+            href="https://www.linkedin.com/company/quantumsolutionsgroup"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="powered-company"
+          >
+            Quantum Solutions Group
           </a>
           <span className="powered-sep">|</span>
-          <span className="powered-name">Abdullah Shahid</span>
-        </span>
-        <span className="powered-right">
-          <span className="real-badge">REAL</span>
-          <span className="powered-copy">© 2026 Zain Autos</span>
+          <a
+            href="https://wa.me/923297969295"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="powered-person"
+          >
+            Abdullah Shahid
+          </a>
         </span>
       </div>
     </div>
